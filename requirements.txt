@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas
+numpy
+requests
+Pillow
+imageio
+imageio-ffmpeg
+openai
